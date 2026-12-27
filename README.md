@@ -73,3 +73,7 @@ This project demonstrates applied software architecture: layered modular design,
 ## License
 
 Released under the MIT License.
+
+## Repository Summary
+
+Bilingual Laravel 10/PHP/MySQL tourism platform connecting tourists with licensed Saudi tour guides — Gemini AI assistant, Pusher real-time chat, 2FA/social auth/RBAC.
